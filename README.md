@@ -5,7 +5,7 @@
 
   <p>
     <a href="https://github.com/sP3rKo/zyncapp/releases/latest">
-      <img src="https://img.shields.io/badge/Download-Zync%20v1.0.1%20(.exe)-6366f1?style=for-the-badge&logo=windows&logoColor=white" alt="Download Zync for Windows" />
+      <img src="https://img.shields.io/badge/Download-Zync%20v1.1.1%20(.exe)-6366f1?style=for-the-badge&logo=windows&logoColor=white" alt="Download Zync for Windows" />
     </a>
   </p>
 </div>
@@ -14,8 +14,8 @@
 
 ## 📥 طريقة التحميل والتثبيت (Installation)
 
-1. اضغط على زر **Download Zync v1.0.1 (.exe)** في الأعلى، أو انتقل إلى **[صفحة الإصدارات (Releases)](https://github.com/sP3rKo/zyncapp/releases/latest)**.
-2. حمّل ملف التثبيت **`Zync Setup 1.0.1.exe`**.
+1. اضغط على زر **Download Zync v1.1.1 (.exe)** في الأعلى، أو انتقل إلى **[صفحة الإصدارات (Releases)](https://github.com/sP3rKo/zyncapp/releases/latest)**.
+2. حمّل ملف التثبيت **`Zync Setup 1.1.1.exe`** (أو أحدث نسخة متوفرة في صفحة الإصدارات).
 3. شغّل الملف ليتم تثبيت البرنامج تلقائياً على جهازك (سيتم إنشاء اختصار على سطح المكتب وقائمة ابدأ).
 
 ---
