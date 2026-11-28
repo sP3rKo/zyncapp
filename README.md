@@ -1,43 +1,32 @@
 <div align="center">
-  <img src="public/icon.svg" alt="Zync Logo" width="90" height="90" />
   <h1>Zync</h1>
-  <p><strong>تطبيق تواصل فوري ومكالمات صوتية ومرئية وبث شاشة سريع وخفيف لنظام Windows والويب</strong></p>
-  <p><em>Real-time Messaging, Voice & Video Calls, and Screen Sharing Desktop & Web App</em></p>
+  <p><strong>تطبيق تواصل فوري ومكالمات صوتية ومرئية وبث شاشة سريع وخفيف لنظام Windows</strong></p>
+  <p><em>Real-time Messaging, Voice & Video Calls, and Screen Sharing for Windows</em></p>
 
   <p>
-    <a href="https://github.com/sP3rKo/zync/releases/latest">
-      <img src="https://img.shields.io/badge/Download-Windows%20Setup%20(.exe)-6366f1?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" />
+    <a href="https://github.com/sP3rKo/zyncapp/releases/latest">
+      <img src="https://img.shields.io/badge/Download-Zync%20for%20Windows%20(.exe)-6366f1?style=for-the-badge&logo=windows&logoColor=white" alt="Download Zync for Windows" />
     </a>
   </p>
 </div>
 
 ---
 
-## ✨ المميزات الرئيسية (Features)
+## 📥 طريقة التحميل والتثبيت (Installation)
 
-- 💬 **دردشة فورية متكاملة:** رسائل نصية، ردود، تعديل وحذف الرسائل، تفاعلات بالإيموجي، ومؤشر "يكتب الآن..." وحالة الاتصال المباشر.
-- 🎤 **رسائل صوتية ومرفقات:** تسجيل وإرسال فويس نوت بضغطة زر، ومشاركة الصور والفيديوهات والملفات وتثبيت الرسائل المهمة.
-- 📞 **مكالمات صوتية وفيديو وبث شاشة:** غرف صوتية مباشرة بجودة عالية ومشاركة الشاشة (Screen Share) مع عداد متصلين لحظي ونظام رنين للأصدقاء والقروبات.
-- 🆔 **نظام إضافة سريع:** لكل مستخدم رقم تعريفي فريد من 8 أرقام (`#XXXXXXXX`) لإرسال طلبات الصداقة ودعوات القروبات بسهولة.
-- 🔔 **العمل في الخلفية (System Tray):** يعمل التطبيق في الخلفية بجانب ساعة النظام ليصلك رنين المكالمات وإشعارات الرسائل فوراً حتى عند إغلاق النافذة.
-- 🎨 **ثيمات متعددة:** تخصيص مظهر التطبيق بعدة ألوان داكنة مريحة للعين.
-
----
-
-## 📥 طريقة التحميل والتثبيت على Windows
-
-1. انتقل إلى صفحة **[الإصدارات (Releases)](https://github.com/sP3rKo/zync/releases/latest)** في هذا المستودع.
+1. اضغط على زر **Download Zync for Windows (.exe)** في الأعلى، أو انتقل إلى **[صفحة الإصدارات (Releases)](https://github.com/sP3rKo/zyncapp/releases/tag/v1.0.0)**.
 2. حمّل ملف التثبيت **`Zync Setup 1.0.0.exe`**.
-3. شغّل الملف ليتم تثبيت البرنامج وإضافة اختصار له على سطح المكتب وقائمة ابدأ تلقائياً.
+3. شغّل الملف ليتم تثبيت البرنامج تلقائياً على جهازك (سيتم إنشاء اختصار على سطح المكتب وقائمة ابدأ).
 
 ---
 
-## 🛠️ التقنيات المستخدمة (Tech Stack)
+## ✨ أبرز المميزات (Features)
 
-- **Frontend:** React, Vite, Tailwind CSS, Lucide Icons
-- **Desktop Wrapper:** Electron & Electron Builder
-- **Backend & Realtime:** Supabase (Auth, Database, Storage, Realtime Presence)
-- **Voice, Video & Screen Share:** LiveKit
+- 💬 **محادثات فورية متكاملة:** رسائل نصية سريعة، ردود، تعديل وحذف، تفاعلات بالإيموجي، ومؤشر الكتابة المباشر.
+- 🎤 **رسائل صوتية ومرفقات:** تسجيل وإرسال فويس نوت، ومشاركة الصور والفيديوهات والملفات وتثبيت الرسائل.
+- 📞 **مكالمات صوتية وفيديو وبث شاشة:** غرف صوتية مباشرة بجودة عالية ومشاركة الشاشة مع نظام رنين للأصدقاء والقروبات.
+- 🔔 **العمل في الخلفية (System Tray):** يبقى البرنامج نشطاً بجانب الساعة ليصلك رنين المكالمات وإشعارات الرسائل فوراً.
+- 🎨 **ثيمات متعددة:** واجهة عصرية مع خيارات ألوان داكنة مريحة للعين.
 
 ---
 
