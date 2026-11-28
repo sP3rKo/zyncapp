@@ -5,7 +5,7 @@
 
   <p>
     <a href="https://github.com/sP3rKo/zyncapp/releases/latest">
-      <img src="https://img.shields.io/badge/Download-Zync%20for%20Windows%20(.exe)-6366f1?style=for-the-badge&logo=windows&logoColor=white" alt="Download Zync for Windows" />
+      <img src="https://img.shields.io/badge/Download-Zync%20v1.0.1%20(.exe)-6366f1?style=for-the-badge&logo=windows&logoColor=white" alt="Download Zync for Windows" />
     </a>
   </p>
 </div>
@@ -14,14 +14,16 @@
 
 ## 📥 طريقة التحميل والتثبيت (Installation)
 
-1. اضغط على زر **Download Zync for Windows (.exe)** في الأعلى، أو انتقل إلى **[صفحة الإصدارات (Releases)](https://github.com/sP3rKo/zyncapp/releases/tag/v1.0.0)**.
-2. حمّل ملف التثبيت **`Zync Setup 1.0.0.exe`**.
+1. اضغط على زر **Download Zync v1.0.1 (.exe)** في الأعلى، أو انتقل إلى **[صفحة الإصدارات (Releases)](https://github.com/sP3rKo/zyncapp/releases/latest)**.
+2. حمّل ملف التثبيت **`Zync Setup 1.0.1.exe`**.
 3. شغّل الملف ليتم تثبيت البرنامج تلقائياً على جهازك (سيتم إنشاء اختصار على سطح المكتب وقائمة ابدأ).
 
 ---
 
 ## ✨ أبرز المميزات (Features)
 
+- 🌐 **واجهة ثنائية اللغة (عربي / إنجليزي):** التبديل السلس بين العربية (`RTL`) والإنجليزية (`LTR`) من الإعدادات.
+- 🔄 **تحديث تلقائي مدمج (Auto-Updater):** يتحقق البرنامج تلقائياً من التحديثات الجديدة ويثبتها مباشرة من داخل التطبيق.
 - 💬 **محادثات فورية متكاملة:** رسائل نصية سريعة، ردود، تعديل وحذف، تفاعلات بالإيموجي، ومؤشر الكتابة المباشر.
 - 🎤 **رسائل صوتية ومرفقات:** تسجيل وإرسال فويس نوت، ومشاركة الصور والفيديوهات والملفات وتثبيت الرسائل.
 - 📞 **مكالمات صوتية وفيديو وبث شاشة:** غرف صوتية مباشرة بجودة عالية ومشاركة الشاشة مع نظام رنين للأصدقاء والقروبات.
